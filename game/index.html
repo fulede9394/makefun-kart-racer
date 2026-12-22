@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Circuit — Kart Grand Prix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <section id="titleScreen" class="overlay">
+    <div class="panel title-panel">
+      <p class="kicker">SUNSET COAST &middot; 3 LAPS &middot; 8 RACERS</p>
+      <h1>CINDER<br>CIRCUIT</h1>
+      <p class="sub">Kart Grand Prix</p>
+      <p class="blurb">Drift the cliff bends, grab item boxes, and cross the
+        checkered line first. Seven rivals will not make it easy.</p>
+      <div class="controls-grid">
+        <span><b>W / &uarr;</b> accelerate</span>
+        <span><b>S / &darr;</b> brake &amp; reverse</span>
+        <span><b>A D / &larr; &rarr;</b> steer</span>
+        <span><b>Shift / Space</b> drift, release for boost</span>
+        <span><b>E / Click</b> use item</span>
+        <span><b>P</b> pause &middot; <b>M</b> mute &middot; <b>R</b> restart</span>
+      </div>
+      <button id="startBtn" type="button">START RACE</button>
+      <p class="hint">or press Enter</p>
+    </div>
+  </section>
+
+  <section id="resultScreen" class="overlay hidden">
+    <div class="panel result-panel">
+      <div class="checker"></div>
+      <h2 id="resultTitle">YOU WIN!</h2>
+      <p id="resultSub" class="sub"></p>
+      <ol id="standings"></ol>
+      <button id="restartBtn" type="button">RACE AGAIN</button>
+      <p class="hint">or press R</p>
+    </div>
+  </section>
+
+  <section id="pauseScreen" class="overlay hidden">
+    <div class="panel small-panel">
+      <h2>PAUSED</h2>
+      <p class="blurb">Press P or Esc to keep racing.</p>
+      <button id="resumeBtn" type="button">RESUME</button>
+    </div>
+  </section>
+</main>
+<script src="audio.js"></script>
+<script src="track.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
